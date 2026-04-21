@@ -1,12 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
-    <title>作品</title>
-    <img src="https://cdn.britannica.com/34/240534-050-B8C4B11E/Porcupine-fish-Diodon-hystox.jpg" width="200" />
+    <title>AIGC作品集</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 40px;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
 
+        h3 {
+            margin-top: 30px;
+            color: #333;
+        }
+
+        /* 圖片基本樣式與放大動畫設定 */
+        .aigc-img {
+            width: 50%;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+
+        .aigc-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+    </style>
 </head>
 <body>
+
+<h2>本學期的 AIGC 作業</h2>
+
+<h3>作品一</h3>
+<img src="unnamed.jpg" class="aigc-img">
+
+<h3>作品二</h3>
+<img src="Gemini_Generated_Image_adnws0adnws0adnw.png" class="aigc-img">
+
+<h3>作品三</h3>
+<img src="Gemini_Generated_Image_ln0jkeln0jkeln0j.png" class="aigc-img">
 
 </body>
 </html>
